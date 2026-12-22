@@ -1,0 +1,27 @@
+{
+  "version": "WR-DICT-1",
+  "built": "2026-12-22",
+  "source": "SCOWL 2020.12.07 (levels 10-80)",
+  "meanings": "WordNet 3.x (Princeton University) via wordnet-db",
+  "familyFilter": "LDNOOBW naughty-words (CC-BY-4.0)",
+  "counts": {
+    "total": 251803,
+    "plural": 35000,
+    "verbForm": 24089,
+    "offensive": 333,
+    "american": 8245,
+    "british": 8294,
+    "withMeaning": 51721,
+    "byLevel": {
+      "10": 4014,
+      "20": 7097,
+      "35": 29122,
+      "40": 4912,
+      "50": 18364,
+      "55": 5946,
+      "60": 10325,
+      "70": 35880,
+      "80": 136143
+    }
+  }
+}

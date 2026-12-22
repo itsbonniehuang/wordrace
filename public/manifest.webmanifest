@@ -1,0 +1,10 @@
+{
+  "name": "WORD RACE",
+  "short_name": "Word Race",
+  "description": "Find words. Get points. Beat the clock.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0C1726",
+  "theme_color": "#142438",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
